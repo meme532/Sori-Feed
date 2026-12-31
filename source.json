@@ -1,0 +1,34 @@
+{
+  "name": "소리서재",
+  "identifier": "me.sorishelf.feed",
+  "sourceURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Icon.png",
+  "apps": [
+    {
+      "name": "소리서재",
+      "developerName": "meme532",
+      "bundleIdentifier": "me.sorishelf.personal",
+      "iconURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Icon.png",
+      "localizedDescription": "애니, 만화, 웹툰, 소설, 라이트노벨 감상 기록장",
+      "tintColor": "7966DC",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31T16:52:47Z",
+          "size": 212902,
+          "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.1.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "소리서재 1.0.1 업데이트"
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-12-31T16:52:47Z",
+      "versionDescription": "소리서재 1.0.1 업데이트",
+      "size": 212902,
+      "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.1.ipa",
+      "appPermissions": {},
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
