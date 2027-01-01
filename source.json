@@ -13,6 +13,14 @@
       "tintColor": "7966DC",
       "versions": [
         {
+          "version": "1.0.4",
+          "date": "2027-01-01T13:57:20Z",
+          "size": 318684,
+          "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.4.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "애니·도서 통합 검색 · 작품 정보 자동 입력 · 별을 눌러 0.5점 단위로 평가하고 감상평 남기기"
+        },
+        {
           "version": "1.0.3",
           "date": "2027-01-01T09:59:36Z",
           "size": 267981,
@@ -37,11 +45,11 @@
           "localizedDescription": "소리서재 1.0.1 업데이트"
         }
       ],
-      "version": "1.0.3",
-      "versionDate": "2027-01-01T09:59:36Z",
-      "versionDescription": "한국어 애니 제목과 표지 검색 · 최근 감상 카드 · 파스텔 서재 · 설치 버전 표시",
-      "size": 267981,
-      "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.3.ipa",
+      "version": "1.0.4",
+      "versionDate": "2027-01-01T13:57:20Z",
+      "versionDescription": "애니·도서 통합 검색 · 작품 정보 자동 입력 · 별을 눌러 0.5점 단위로 평가하고 감상평 남기기",
+      "size": 318684,
+      "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.4.ipa",
       "appPermissions": {},
       "screenshotURLs": []
     }
