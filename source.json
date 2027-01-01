@@ -13,6 +13,14 @@
       "tintColor": "7966DC",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2027-01-01T01:16:09Z",
+          "size": 227623,
+          "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.2.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "두 글자부터 제목 자동완성 · 리디 표지 및 작가 검색 · 위키백과 사진 제거"
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-31T16:52:47Z",
           "size": 212902,
@@ -21,11 +29,11 @@
           "localizedDescription": "소리서재 1.0.1 업데이트"
         }
       ],
-      "version": "1.0.1",
-      "versionDate": "2026-12-31T16:52:47Z",
-      "versionDescription": "소리서재 1.0.1 업데이트",
-      "size": 212902,
-      "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.1.ipa",
+      "version": "1.0.2",
+      "versionDate": "2027-01-01T01:16:09Z",
+      "versionDescription": "두 글자부터 제목 자동완성 · 리디 표지 및 작가 검색 · 위키백과 사진 제거",
+      "size": 227623,
+      "downloadURL": "https://raw.githubusercontent.com/meme532/Sori-Feed/main/Sori-1.0.2.ipa",
       "appPermissions": {},
       "screenshotURLs": []
     }
